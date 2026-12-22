@@ -2,10 +2,6 @@
 
 ### Junior Flutter Developer | Flutter & Dart
 
-I'm a Junior Flutter Developer at **Digital Base**, based in Yangon, Myanmar. I enjoy building cross-platform mobile applications, creating reusable UI components, and turning UI/UX designs into responsive, functional experiences.
-
-I'm continuously improving my skills in **state management, REST API integration, Firebase, and Clean Architecture** while building practical projects and publishing reusable Flutter packages.
-
 - 💼 Junior Mobile Developer at Digital Base
 - 📱 Developing cross-platform applications with Flutter and Dart
 - 🔌 Working with REST APIs and backend integrations
