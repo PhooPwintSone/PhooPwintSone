@@ -1,14 +1,6 @@
 # Hi, I'm Phoo Pwint Sone 👋
 
 ### Junior Flutter Developer | Flutter & Dart
-
-- 💼 Junior Mobile Developer at Digital Base
-- 📱 Developing cross-platform applications with Flutter and Dart
-- 🔌 Working with REST APIs and backend integrations
-- 🧩 Exploring scalable architecture and maintainable code
-- 📦 Published Flutter packages on pub.dev
-- 🌏 Interested in international remote Flutter opportunities
-
 ---
 
 ### 🚀 Published Flutter Packages
